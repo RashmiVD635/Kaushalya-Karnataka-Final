@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">ಕಂಪ್ಲೀಟ್ ಆ್ಯಪ್</string>
+    <string name="add_edit_service">ಸೇವೆ ಸೇರಿಸಿ/ತಿದ್ದುಪಡಿ ಮಾಡಿ</string>
+    <string name="service_title">ಸೇವೆಯ ಶೀರ್ಷಿಕೆ</string>
+    <string name="base_price">ಮೂಲ ಬೆಲೆ</string>
+    <string name="select_hardware">ಹಾರ್ಡ್‌ವೇರ್ ಘಟಕಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ:</string>
+    <string name="save_service">ಸೇವೆ ಉಳಿಸಿ</string>
+    <string name="warranty_badge">%1$dತಿಂಗಳ ಖಾತರಿ</string>
+    <string name="starting_at">ಪ್ರಾರಂಭಿಕ ಬೆಲೆ $%1$s</string>
+    <string name="parts_included">%1$d ಭಾಗಗಳನ್ನು ಒಳಗೊಂಡಿದೆ</string>
+    <string name="worker_profile">ಕೆಲಸಗಾರನ ಪ್ರೊಫೈಲ್</string>
+    <string name="diagnostic_photos">ರೋಗನಿರ್ಣಯದ ಫೋಟೋಗಳು</string>
+    <string name="upload_evidence">ಮೊದಲು ಮತ್ತು ನಂತರದ ಸಾಕ್ಷ್ಯವನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಿ</string>
+    <string name="save_evidence">ಸಾಕ್ಷ್ಯವನ್ನು ಉಳಿಸಿ</string>
+    <string name="my_certifications">ನನ್ನ ಪ್ರಮಾಣಪತ್ರಗಳು</string>
+    <string name="no_certifications">ಇನ್ನೂ ಯಾವುದೇ ಪ್ರಮಾಣಪತ್ರಗಳನ್ನು ಅಪ್‌ಲೋಡ್ ಮಾಡಲಾಗಿಲ್ಲ.</string>
+    <string name="issued_by">ವಿತರಿಸಿದವರು: %1$s</string>
+    <string name="repair_history">ದುರಸ್ತಿ ಇತಿಹಾಸ</string>
+    <string name="parts_cost">ಭಾಗಗಳು: $%1$s</string>
+    <string name="labour_cost">ಕಾರ್ಮಿಕರು: $%1$s</string>
+    <string name="total_cost">ಒಟ್ಟು: $%1$s</string>
+    <string name="job_cost_estimator">ಉದ್ಯೋಗ ವೆಚ್ಚ ಅಂದಾಜಿಸುವಿಕೆ</string>
+    <string name="describe_fault">ದೋಷವನ್ನು ವಿವರಿಸಿ...</string>
+    <string name="generate_estimate">AI ಅಂದಾಜು ರಚಿಸಿ</string>
+    <string name="share_whatsapp">ವಾಟ್ಸಾಪ್ ಮೂಲಕ ಹಂಚಿಕೊಳ್ಳಿ</string>
+    <string name="worker_dashboard">ಕೆಲಸಗಾರನ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="quick_actions">ತ್ವರಿತ ಕ್ರಿಯೆಗಳು</string>
+    <string name="find_service">ಸೇವೆಯನ್ನು ಹುಡುಕಿ</string>
+    <string name="hardware_categories">ಹಾರ್ಡ್‌ವೇರ್ ವರ್ಗಗಳು</string>
+    <string name="recommended_workers">ಶಿಫಾರಸು ಮಾಡಿದ ಕೆಲಸಗಾರರು</string>
+</resources>

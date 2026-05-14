@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">CompleteApp</string>
+    <string name="add_edit_service">Add/Edit Service</string>
+    <string name="service_title">Service Title</string>
+    <string name="base_price">Base Price</string>
+    <string name="select_hardware">Select Hardware Components:</string>
+    <string name="save_service">Save Service</string>
+    <string name="warranty_badge">%1$dM Warranty</string>
+    <string name="starting_at">Starting at $%1$s</string>
+    <string name="parts_included">%1$d Parts Included</string>
+    <string name="worker_profile">Worker Profile</string>
+    <string name="diagnostic_photos">Diagnostic Photos</string>
+    <string name="upload_evidence">Upload Before &amp; After Evidence</string>
+    <string name="save_evidence">Save Evidence</string>
+    <string name="my_certifications">My Certifications</string>
+    <string name="no_certifications">No certifications uploaded yet.</string>
+    <string name="issued_by">Issued by: %1$s</string>
+    <string name="repair_history">Repair History</string>
+    <string name="parts_cost">Parts: $%1$s</string>
+    <string name="labour_cost">Labour: $%1$s</string>
+    <string name="total_cost">Total: $%1$s</string>
+    <string name="job_cost_estimator">Job Cost Estimator</string>
+    <string name="describe_fault">Describe the fault...</string>
+    <string name="generate_estimate">Generate AI Estimate</string>
+    <string name="share_whatsapp">Share via WhatsApp</string>
+    <string name="worker_dashboard">Worker Dashboard</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="find_service">Find a Service</string>
+    <string name="hardware_categories">Hardware Categories</string>
+    <string name="recommended_workers">Recommended Workers</string>
+</resources>

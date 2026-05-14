@@ -1,0 +1,50 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // Users Collection
+    match /users/{userId} {
+      allow read: if isAuthenticated();
+      allow write: if isOwner(userId);
+      // Only Cloud Functions can update 'repairStats' directly (bypasses rules)
+    }
+
+    // Repair History Collection
+    match /repair_history/{entryId} {
+      // Anyone authenticated can read (customers might want to see history)
+      allow read: if isAuthenticated();
+      // Only the worker who performed the job can create/update
+      allow create, update: if isAuthenticated() && request.resource.data.workerId == request.auth.uid;
+      allow delete: if isAuthenticated() && resource.data.workerId == request.auth.uid;
+    }
+
+    // Certifications Collection
+    match /certifications/{certId} {
+      allow read: if isAuthenticated();
+      // Workers can create, but cannot set 'isVerifiedByAdmin' to true
+      allow create: if isAuthenticated() 
+                    && request.resource.data.workerId == request.auth.uid
+                    && request.resource.data.isVerifiedByAdmin == false;
+      allow update: if isAuthenticated() 
+                    && resource.data.workerId == request.auth.uid
+                    && request.resource.data.isVerifiedByAdmin == resource.data.isVerifiedByAdmin; // cannot self-verify
+      allow delete: if isAuthenticated() && resource.data.workerId == request.auth.uid;
+    }
+
+    // Services Collection
+    match /services/{serviceId} {
+      allow read: if isAuthenticated();
+      allow create, update, delete: if isAuthenticated() && request.resource.data.workerId == request.auth.uid;
+    }
+  }
+}
